@@ -1,0 +1,15 @@
+pandas>=2.2.0
+spacy>=3.8.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+chromadb>=1.5.0
+mlflow>=3.13.0
+streamlit>=1.40.0
+# Extra utility helper to make sure spacy installs smoothly on Python 3.13
+#python -m spacy download en_core_web_sm
+#pip install pyspellchecker
+#pip install sentence-transformers
+#pip install groq
+#pip install streamlit
+#pip install torch --index-url https://download.pytorch.org/whl/cu118
+setuptools
